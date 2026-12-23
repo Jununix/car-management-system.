@@ -26,14 +26,6 @@ Features (full CRUD) for a car showroom with stock:
 `config.php` already uses XAMPP's default login (user `root`, empty password).
 If you set a MySQL password, put it in `config.php`.
 
-**Troubleshooting**
-- *"Could not connect to MySQL"*: MySQL is not started, the schema was not imported,
-  or the password in `config.php` is wrong.
-- *MySQL won't start*: port 3306 is in use by another MySQL. Stop it, or change the port
-  in XAMPP and in `config.php`.
-- *Apache won't start*: port 80 is in use (often Skype or IIS). Change Apache's port to 8080
-  and open http://localhost:8080/car_management/.
-
 ## Structure
 
 ```
